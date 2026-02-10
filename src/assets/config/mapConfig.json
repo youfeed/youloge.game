@@ -1,0 +1,33 @@
+{
+  "tileSize": 64,
+  "map": {
+    "width": 1000,
+    "height": 1000
+  },
+  "tiles": [
+    {
+      "id": 0,
+      "type": "ground",
+      "color": "#4a4a6a",
+      "walkable": true
+    },
+    {
+      "id": 1,
+      "type": "wall",
+      "color": "#2a2a4a",
+      "walkable": false
+    },
+    {
+      "id": 2,
+      "type": "grass",
+      "color": "#3a6a3a",
+      "walkable": true
+    },
+    {
+      "id": 3,
+      "type": "water",
+      "color": "#3a6a8a",
+      "walkable": false
+    }
+  ]
+}

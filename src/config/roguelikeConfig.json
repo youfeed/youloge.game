@@ -1,0 +1,24 @@
+{
+  "spritesheets": [
+    {
+      "name": "roguelike",
+      "json": "/roguelike/spritesheet.json",
+      "image": "/roguelike/spritesheet.png"
+    }
+  ],
+  "characters": {
+    "player": {
+      "name": "玩家角色",
+      "spritesheet": "roguelike",
+      "animations": {
+        "idle": "player_idle",
+        "walk_down": "player_walk_down",
+        "walk_left": "player_walk_left",
+        "walk_right": "player_walk_right",
+        "walk_up": "player_walk_up"
+      },
+      "speed": 5,
+      "health": 100
+    }
+  }
+}

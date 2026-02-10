@@ -1,0 +1,91 @@
+{
+  "spritesheets": [
+    {
+      "name": "overworld",
+      "json": "/assets/gfx/Overworld.json",
+      "image": "/assets/gfx/Overworld.png"
+    }
+  ],
+  "tileTypes": {
+    "0": {
+      "texture": "ground_0",
+      "walkable": true,
+      "type": "ground"
+    },
+    "1": {
+      "texture": "ground_1",
+      "walkable": true,
+      "type": "ground"
+    },
+    "2": {
+      "texture": "ground_2",
+      "walkable": true,
+      "type": "ground"
+    },
+    "3": {
+      "texture": "ground_3",
+      "walkable": true,
+      "type": "ground"
+    },
+    "10": {
+      "texture": "wall_0",
+      "walkable": false,
+      "type": "wall"
+    },
+    "11": {
+      "texture": "wall_1",
+      "walkable": false,
+      "type": "wall"
+    },
+    "12": {
+      "texture": "wall_2",
+      "walkable": false,
+      "type": "wall"
+    },
+    "13": {
+      "texture": "wall_3",
+      "walkable": false,
+      "type": "wall"
+    },
+    "20": {
+      "texture": "water_0",
+      "walkable": false,
+      "type": "water"
+    },
+    "21": {
+      "texture": "water_1",
+      "walkable": false,
+      "type": "water"
+    },
+    "22": {
+      "texture": "water_2",
+      "walkable": false,
+      "type": "water"
+    },
+    "23": {
+      "texture": "water_3",
+      "walkable": false,
+      "type": "water"
+    },
+    "30": {
+      "texture": "tree",
+      "walkable": false,
+      "type": "obstacle"
+    },
+    "31": {
+      "texture": "rock",
+      "walkable": false,
+      "type": "obstacle"
+    },
+    "40": {
+      "texture": "house",
+      "walkable": false,
+      "type": "building"
+    },
+    "41": {
+      "texture": "castle",
+      "walkable": false,
+      "type": "building"
+    }
+  }
+}

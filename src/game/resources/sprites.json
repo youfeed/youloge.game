@@ -1,0 +1,19 @@
+{
+  "player": {
+    "idle": {
+      "width": 32,
+      "height": 32,
+      "color": "#00ff00"
+    },
+    "walk": {
+      "width": 32,
+      "height": 32,
+      "color": "#00cc00"
+    },
+    "run": {
+      "width": 32,
+      "height": 32,
+      "color": "#009900"
+    }
+  }
+}
